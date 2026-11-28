@@ -1078,5 +1078,17 @@
     "tests_errored": 10,
     "tests_skipped": 45,
     "results_html_url": "https://anvilproject.github.io/galaxy-tests/tool-tests/anvil-test-ci-261127-154212/results.html"
+  },
+  {
+    "run_id": "anvil-test-ci-261128-143742",
+    "timestamp": "2026-11-28T14:37:42",
+    "duration_seconds": 8043.315376,
+    "tools_attempted": 249,
+    "tests_total": 1460,
+    "tests_passed": 1298,
+    "tests_failed": 35,
+    "tests_errored": 29,
+    "tests_skipped": 45,
+    "results_html_url": "https://anvilproject.github.io/galaxy-tests/tool-tests/anvil-test-ci-261128-143742/results.html"
   }
 ]
