@@ -1,0 +1,4670 @@
+{
+  "run_id": "anvil-test-ci-261127-154212",
+  "github_run_id": "46026787151",
+  "queried_at": "2026-11-29T21:56:14Z",
+  "rainstone_revision": "36e7fadc-3c86-4ef3-879b-a22f779b3fca",
+  "main_vm": {
+    "rainstone": 1.9677,
+    "billing": 1.9821,
+    "difference": -0.0144
+  },
+  "gcp_batch": {
+    "rainstone": 10.7261,
+    "billing": 10.766,
+    "difference": -0.0399,
+    "rainstone_jobs": 773,
+    "billing_jobs": 773,
+    "only_in_rainstone": [],
+    "only_in_billing": [],
+    "unpriced_in_rainstone": {
+      "jobs": 0,
+      "jobs_with_billing": 0,
+      "billing": 0.0
+    }
+  },
+  "total": {
+    "rainstone": 12.6939,
+    "billing": 12.7481,
+    "difference": -0.0542
+  },
+  "jobs": [
+    {
+      "resource_key": "anvil-test-1795795381-de158d01-347",
+      "rainstone": 0.016484,
+      "billing": 0.016543,
+      "difference": -5.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795382-3665ad3a-350",
+      "rainstone": 0.012565,
+      "billing": 0.012612,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795382-ae6940c4-351",
+      "rainstone": 0.010036,
+      "billing": 0.010102,
+      "difference": -6.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795383-0136e421-352",
+      "rainstone": 0.00666,
+      "billing": 0.006731,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795384-4ccd15ff-354",
+      "rainstone": 0.005482,
+      "billing": 0.005534,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795384-77501a72-355",
+      "rainstone": 0.006649,
+      "billing": 0.006673,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795384-ad18aecd-349",
+      "rainstone": 0.012072,
+      "billing": 0.012142,
+      "difference": -7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795385-53ec9d75-357",
+      "rainstone": 0.00666,
+      "billing": 0.006687,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795385-84803fd4-348",
+      "rainstone": 0.012518,
+      "billing": 0.012578,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795385-dc4ce086-356",
+      "rainstone": 0.106498,
+      "billing": 0.1066,
+      "difference": -0.000102
+    },
+    {
+      "resource_key": "anvil-test-1795795386-ccd4750c-358",
+      "rainstone": 0.024937,
+      "billing": 0.024989,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795395-37b32d1c-366",
+      "rainstone": 0.029857,
+      "billing": 0.029946,
+      "difference": -8.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795399-262614de-369",
+      "rainstone": 0.019602,
+      "billing": 0.019694,
+      "difference": -9.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795399-59f5a1da-368",
+      "rainstone": 0.019883,
+      "billing": 0.019941,
+      "difference": -5.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795401-22bc4501-374",
+      "rainstone": 0.00448,
+      "billing": 0.004493,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795401-31cb8e88-375",
+      "rainstone": 0.004157,
+      "billing": 0.004168,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795401-a1634037-373",
+      "rainstone": 0.004366,
+      "billing": 0.004386,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795401-e61898b6-372",
+      "rainstone": 0.004522,
+      "billing": 0.004534,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795402-fd085086-376",
+      "rainstone": 0.025118,
+      "billing": 0.025194,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795403-1a784477-378",
+      "rainstone": 0.019542,
+      "billing": 0.019585,
+      "difference": -4.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795406-09560785-377",
+      "rainstone": 0.033194,
+      "billing": 0.03324,
+      "difference": -4.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795407-72e05ab2-370",
+      "rainstone": 0.003071,
+      "billing": 0.003101,
+      "difference": -3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795414-4c79b8d2-386",
+      "rainstone": 0.020298,
+      "billing": 0.020345,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795417-a338ec17-388",
+      "rainstone": 0.016552,
+      "billing": 0.016621,
+      "difference": -6.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795419-2e5e270b-391",
+      "rainstone": 0.004079,
+      "billing": 0.004087,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795423-53c3a18b-394",
+      "rainstone": 0.013321,
+      "billing": 0.013363,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795423-9d60bb9c-395",
+      "rainstone": 0.013414,
+      "billing": 0.013443,
+      "difference": -2.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795424-8faa7cf4-199",
+      "rainstone": 0.005449,
+      "billing": 0.005472,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795425-6a6467c5-397",
+      "rainstone": 0.013943,
+      "billing": 0.013965,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795431-24283376-198",
+      "rainstone": 0.005572,
+      "billing": 0.005579,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795431-efd332da-401",
+      "rainstone": 0.013014,
+      "billing": 0.013038,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795436-5aa2c6bf-274",
+      "rainstone": 0.005323,
+      "billing": 0.005336,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795436-9f83468b-206",
+      "rainstone": 0.005255,
+      "billing": 0.005268,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795437-d3d357ec-300",
+      "rainstone": 0.069712,
+      "billing": 0.069906,
+      "difference": -0.000194
+    },
+    {
+      "resource_key": "anvil-test-1795795439-54f1b2ea-408",
+      "rainstone": 0.027107,
+      "billing": 0.027288,
+      "difference": -0.000181
+    },
+    {
+      "resource_key": "anvil-test-1795795440-3a26fb29-410",
+      "rainstone": 0.011889,
+      "billing": 0.011915,
+      "difference": -2.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795444-66364ead-412",
+      "rainstone": 0.00548,
+      "billing": 0.005495,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795444-7f2287e2-414",
+      "rainstone": 0.005858,
+      "billing": 0.005869,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795444-8adc723b-413",
+      "rainstone": 0.005444,
+      "billing": 0.00546,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795445-4dae18de-216",
+      "rainstone": 0.016808,
+      "billing": 0.016852,
+      "difference": -4.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795445-c14c662b-416",
+      "rainstone": 0.005425,
+      "billing": 0.005436,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795445-dc9540aa-415",
+      "rainstone": 0.024499,
+      "billing": 0.024629,
+      "difference": -0.00013
+    },
+    {
+      "resource_key": "anvil-test-1795795449-4e2369e3-293",
+      "rainstone": 0.015557,
+      "billing": 0.015623,
+      "difference": -6.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795450-165a0480-329",
+      "rainstone": 0.019185,
+      "billing": 0.019264,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795451-61d113f2-296",
+      "rainstone": 0.013784,
+      "billing": 0.013873,
+      "difference": -8.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795455-c73b6af8-305",
+      "rainstone": 0.017407,
+      "billing": 0.017467,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795459-0e1ea6d9-333",
+      "rainstone": 0.016234,
+      "billing": 0.01634,
+      "difference": -0.000106
+    },
+    {
+      "resource_key": "anvil-test-1795795460-72a8a014-297",
+      "rainstone": 0.018089,
+      "billing": 0.018146,
+      "difference": -5.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795460-81494767-423",
+      "rainstone": 0.003012,
+      "billing": 0.003024,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795460-bbf7ace7-338",
+      "rainstone": 0.011948,
+      "billing": 0.01196,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795464-1e632bd7-324",
+      "rainstone": 0.016623,
+      "billing": 0.016668,
+      "difference": -4.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795468-695302f8-336",
+      "rainstone": 0.011654,
+      "billing": 0.01167,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795470-97222ec9-335",
+      "rainstone": 0.011414,
+      "billing": 0.01144,
+      "difference": -2.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795475-e5a2774c-424",
+      "rainstone": 0.006491,
+      "billing": 0.006504,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795478-7b4e19ca-332",
+      "rainstone": 0.016855,
+      "billing": 0.016911,
+      "difference": -5.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795492-23fff537-426",
+      "rainstone": 0.003127,
+      "billing": 0.003133,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795493-6b850125-428",
+      "rainstone": 0.018293,
+      "billing": 0.018405,
+      "difference": -0.000112
+    },
+    {
+      "resource_key": "anvil-test-1795795493-c51ff1bb-427",
+      "rainstone": 0.018575,
+      "billing": 0.018674,
+      "difference": -9.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795507-085663b3-431",
+      "rainstone": 0.004093,
+      "billing": 0.004103,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795507-62a417ac-430",
+      "rainstone": 0.003977,
+      "billing": 0.003984,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795509-60541d10-432",
+      "rainstone": 0.004033,
+      "billing": 0.004042,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795515-11d46389-433",
+      "rainstone": 0.005228,
+      "billing": 0.005233,
+      "difference": -5e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795517-53534c47-435",
+      "rainstone": 0.004566,
+      "billing": 0.004576,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795524-a0196109-438",
+      "rainstone": 0.012896,
+      "billing": 0.012958,
+      "difference": -6.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795525-64b8347d-440",
+      "rainstone": 0.002367,
+      "billing": 0.002385,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795526-a1aa298c-441",
+      "rainstone": 0.012014,
+      "billing": 0.012079,
+      "difference": -6.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795526-bc6c42c2-442",
+      "rainstone": 0.002464,
+      "billing": 0.002476,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795527-062f2e01-443",
+      "rainstone": 0.002453,
+      "billing": 0.002463,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795541-f1093ceb-452",
+      "rainstone": 0.284869,
+      "billing": 0.285179,
+      "difference": -0.00031
+    },
+    {
+      "resource_key": "anvil-test-1795795544-9accad51-453",
+      "rainstone": 0.27486,
+      "billing": 0.275038,
+      "difference": -0.000178
+    },
+    {
+      "resource_key": "anvil-test-1795795545-8ad377b6-454",
+      "rainstone": 0.04885,
+      "billing": 0.04899,
+      "difference": -0.00014
+    },
+    {
+      "resource_key": "anvil-test-1795795546-d3eb0c01-455",
+      "rainstone": 0.057589,
+      "billing": 0.057726,
+      "difference": -0.000137
+    },
+    {
+      "resource_key": "anvil-test-1795795564-4844ea8d-463",
+      "rainstone": 0.004223,
+      "billing": 0.004242,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795579-9896da7d-469",
+      "rainstone": 0.0025,
+      "billing": 0.002509,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795580-ed755637-470",
+      "rainstone": 0.00235,
+      "billing": 0.00237,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795598-cfc569c9-474",
+      "rainstone": 0.025907,
+      "billing": 0.026007,
+      "difference": -0.0001
+    },
+    {
+      "resource_key": "anvil-test-1795795603-b2ad0430-475",
+      "rainstone": 0.027573,
+      "billing": 0.027681,
+      "difference": -0.000108
+    },
+    {
+      "resource_key": "anvil-test-1795795608-5f053b51-476",
+      "rainstone": 0.005348,
+      "billing": 0.005369,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795614-b316c4d0-478",
+      "rainstone": 0.004687,
+      "billing": 0.004698,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795618-1512ede1-480",
+      "rainstone": 0.004613,
+      "billing": 0.004617,
+      "difference": -4e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795618-594b0735-479",
+      "rainstone": 0.004492,
+      "billing": 0.004508,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795620-391bb0ee-481",
+      "rainstone": 0.004569,
+      "billing": 0.00459,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795621-81d8c647-482",
+      "rainstone": 0.018408,
+      "billing": 0.018518,
+      "difference": -0.00011
+    },
+    {
+      "resource_key": "anvil-test-1795795622-c78dd322-483",
+      "rainstone": 0.009866,
+      "billing": 0.009935,
+      "difference": -6.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795652-bac20e07-492",
+      "rainstone": 0.010386,
+      "billing": 0.010438,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795656-f6aa70f7-497",
+      "rainstone": 0.002485,
+      "billing": 0.002493,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795669-ee18a103-516",
+      "rainstone": 0.002622,
+      "billing": 0.002643,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795673-7cce6d34-523",
+      "rainstone": 0.002541,
+      "billing": 0.002554,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795675-ec2d6101-524",
+      "rainstone": 0.026308,
+      "billing": 0.02642,
+      "difference": -0.000112
+    },
+    {
+      "resource_key": "anvil-test-1795795696-197aa443-565",
+      "rainstone": 0.041107,
+      "billing": 0.041214,
+      "difference": -0.000107
+    },
+    {
+      "resource_key": "anvil-test-1795795698-5b8240dc-567",
+      "rainstone": 0.002669,
+      "billing": 0.002678,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795709-2460ec11-573",
+      "rainstone": 0.009378,
+      "billing": 0.009392,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795716-36c5f966-589",
+      "rainstone": 0.009475,
+      "billing": 0.009488,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795732-930a58b3-598",
+      "rainstone": 0.133098,
+      "billing": 0.133151,
+      "difference": -5.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795739-e8cca54d-600",
+      "rainstone": 0.035754,
+      "billing": 0.035845,
+      "difference": -9.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795741-96828c40-603",
+      "rainstone": 0.017754,
+      "billing": 0.017818,
+      "difference": -6.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795743-4721d5f2-605",
+      "rainstone": 0.0228,
+      "billing": 0.022877,
+      "difference": -7.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795747-82d72b72-609",
+      "rainstone": 0.009194,
+      "billing": 0.009207,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795748-3c9edd62-611",
+      "rainstone": 0.018248,
+      "billing": 0.018369,
+      "difference": -0.000121
+    },
+    {
+      "resource_key": "anvil-test-1795795750-619e9063-612",
+      "rainstone": 0.08042,
+      "billing": 0.080573,
+      "difference": -0.000153
+    },
+    {
+      "resource_key": "anvil-test-1795795751-d28089b8-614",
+      "rainstone": 0.022249,
+      "billing": 0.02232,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795753-c52747d7-615",
+      "rainstone": 0.072273,
+      "billing": 0.072486,
+      "difference": -0.000213
+    },
+    {
+      "resource_key": "anvil-test-1795795755-ac104191-616",
+      "rainstone": 0.008355,
+      "billing": 0.008369,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795768-056db21b-622",
+      "rainstone": 0.016126,
+      "billing": 0.016231,
+      "difference": -0.000105
+    },
+    {
+      "resource_key": "anvil-test-1795795782-93a156ca-634",
+      "rainstone": 0.072489,
+      "billing": 0.072632,
+      "difference": -0.000143
+    },
+    {
+      "resource_key": "anvil-test-1795795805-bd452018-646",
+      "rainstone": 0.00924,
+      "billing": 0.009251,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795818-588a8955-652",
+      "rainstone": 0.005532,
+      "billing": 0.005541,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795874-b7aee4f3-678",
+      "rainstone": 0.008285,
+      "billing": 0.008301,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795884-5be27506-684",
+      "rainstone": 0.003274,
+      "billing": 0.003285,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795885-575b274a-685",
+      "rainstone": 0.003069,
+      "billing": 0.00308,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795886-6195e245-686",
+      "rainstone": 0.003084,
+      "billing": 0.003097,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795887-9ccea3fd-687",
+      "rainstone": 0.009799,
+      "billing": 0.009845,
+      "difference": -4.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795891-da4502e6-689",
+      "rainstone": 0.00285,
+      "billing": 0.002858,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795891-f9ac4687-690",
+      "rainstone": 0.019132,
+      "billing": 0.019212,
+      "difference": -8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795897-7140d344-691",
+      "rainstone": 0.002339,
+      "billing": 0.002356,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795899-2cc6aa95-692",
+      "rainstone": 0.014139,
+      "billing": 0.01421,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795900-4a458231-693",
+      "rainstone": 0.009498,
+      "billing": 0.009696,
+      "difference": -0.000198
+    },
+    {
+      "resource_key": "anvil-test-1795795916-8538f449-697",
+      "rainstone": 0.008464,
+      "billing": 0.008523,
+      "difference": -5.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795917-764df0d4-698",
+      "rainstone": 0.00506,
+      "billing": 0.005077,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795919-e0899988-699",
+      "rainstone": 0.008268,
+      "billing": 0.008357,
+      "difference": -8.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795920-5666c60e-700",
+      "rainstone": 0.005098,
+      "billing": 0.005121,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795921-2d24af79-702",
+      "rainstone": 0.004661,
+      "billing": 0.004694,
+      "difference": -3.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795925-1c3654d6-704",
+      "rainstone": 0.012058,
+      "billing": 0.012138,
+      "difference": -8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795928-9fa6be20-706",
+      "rainstone": 0.003185,
+      "billing": 0.003192,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795931-3f98d132-707",
+      "rainstone": 0.012728,
+      "billing": 0.01283,
+      "difference": -0.000102
+    },
+    {
+      "resource_key": "anvil-test-1795795935-7c6452f4-710",
+      "rainstone": 0.018903,
+      "billing": 0.018976,
+      "difference": -7.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795938-81ecd632-712",
+      "rainstone": 0.004885,
+      "billing": 0.004907,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795939-eb19625a-713",
+      "rainstone": 0.004333,
+      "billing": 0.004346,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795941-84e5c829-716",
+      "rainstone": 0.014202,
+      "billing": 0.014266,
+      "difference": -6.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795943-4d0e4956-718",
+      "rainstone": 0.018459,
+      "billing": 0.018671,
+      "difference": -0.000212
+    },
+    {
+      "resource_key": "anvil-test-1795795943-ab203c37-717",
+      "rainstone": 0.018371,
+      "billing": 0.01849,
+      "difference": -0.000119
+    },
+    {
+      "resource_key": "anvil-test-1795795952-de282218-723",
+      "rainstone": 0.010575,
+      "billing": 0.010603,
+      "difference": -2.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795955-78792367-725",
+      "rainstone": 0.010786,
+      "billing": 0.010826,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795956-1a3c0108-726",
+      "rainstone": 0.004093,
+      "billing": 0.004104,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795957-d4e187fc-727",
+      "rainstone": 0.004139,
+      "billing": 0.00416,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795959-35440fbf-728",
+      "rainstone": 0.004009,
+      "billing": 0.004025,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795960-f8da5340-729",
+      "rainstone": 0.01626,
+      "billing": 0.016355,
+      "difference": -9.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795961-b7b27007-730",
+      "rainstone": 0.010745,
+      "billing": 0.010781,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795962-037d877d-733",
+      "rainstone": 0.004435,
+      "billing": 0.004451,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795963-d8a003cf-735",
+      "rainstone": 0.01097,
+      "billing": 0.011013,
+      "difference": -4.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795963-f5eb3709-734",
+      "rainstone": 0.005377,
+      "billing": 0.005391,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795964-baba0b66-736",
+      "rainstone": 0.005276,
+      "billing": 0.005291,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795966-7f1ce0a5-738",
+      "rainstone": 0.002417,
+      "billing": 0.002433,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795971-686adc69-743",
+      "rainstone": 0.002182,
+      "billing": 0.00219,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795973-2f551ded-744",
+      "rainstone": 0.013835,
+      "billing": 0.013941,
+      "difference": -0.000106
+    },
+    {
+      "resource_key": "anvil-test-1795795975-596ab3b1-746",
+      "rainstone": 0.004449,
+      "billing": 0.004456,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795795976-4435faa3-748",
+      "rainstone": 0.015865,
+      "billing": 0.015894,
+      "difference": -2.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795978-7a8224c0-751",
+      "rainstone": 0.01236,
+      "billing": 0.012448,
+      "difference": -8.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795979-bfe143a6-753",
+      "rainstone": 0.012209,
+      "billing": 0.012283,
+      "difference": -7.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795979-c274fc58-752",
+      "rainstone": 0.013455,
+      "billing": 0.01351,
+      "difference": -5.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795990-83b87297-760",
+      "rainstone": 0.002284,
+      "billing": 0.002295,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795992-b64feded-761",
+      "rainstone": 0.00216,
+      "billing": 0.002172,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795995-320c5bdf-762",
+      "rainstone": 0.002309,
+      "billing": 0.002327,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795997-0cd6c6f7-765",
+      "rainstone": 0.01667,
+      "billing": 0.016712,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795997-40a5048a-766",
+      "rainstone": 0.009542,
+      "billing": 0.009586,
+      "difference": -4.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795998-35bd4ac3-767",
+      "rainstone": 0.012949,
+      "billing": 0.013005,
+      "difference": -5.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795795999-678d8d5e-768",
+      "rainstone": 0.01274,
+      "billing": 0.012898,
+      "difference": -0.000158
+    },
+    {
+      "resource_key": "anvil-test-1795796000-d1b58608-769",
+      "rainstone": 0.00427,
+      "billing": 0.004284,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796007-a39bd6f6-774",
+      "rainstone": 0.017616,
+      "billing": 0.017721,
+      "difference": -0.000105
+    },
+    {
+      "resource_key": "anvil-test-1795796011-5b992d09-777",
+      "rainstone": 0.019754,
+      "billing": 0.019829,
+      "difference": -7.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796011-72bac006-778",
+      "rainstone": 0.003196,
+      "billing": 0.003209,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796030-40d874f3-787",
+      "rainstone": 0.002315,
+      "billing": 0.002324,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796034-eb5ed0de-789",
+      "rainstone": 0.02526,
+      "billing": 0.025336,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796042-d0b7a99d-798",
+      "rainstone": 0.004212,
+      "billing": 0.004225,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796044-12e26f61-799",
+      "rainstone": 0.003264,
+      "billing": 0.003284,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796045-07b9e299-800",
+      "rainstone": 0.006595,
+      "billing": 0.006604,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796048-a4179f17-804",
+      "rainstone": 0.00309,
+      "billing": 0.0031,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796052-f69dc56d-806",
+      "rainstone": 0.002452,
+      "billing": 0.002462,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796063-b5134a93-814",
+      "rainstone": 0.009911,
+      "billing": 0.009924,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796079-27d39872-833",
+      "rainstone": 0.009567,
+      "billing": 0.009632,
+      "difference": -6.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796082-6bb14876-835",
+      "rainstone": 0.009657,
+      "billing": 0.009681,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796083-53ea4e3a-837",
+      "rainstone": 0.011807,
+      "billing": 0.011823,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796085-34f2726b-796",
+      "rainstone": 0.00437,
+      "billing": 0.004387,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796108-ad9b1e73-856",
+      "rainstone": 0.048675,
+      "billing": 0.048877,
+      "difference": -0.000202
+    },
+    {
+      "resource_key": "anvil-test-1795796136-21cb79ed-866",
+      "rainstone": 0.051555,
+      "billing": 0.051669,
+      "difference": -0.000114
+    },
+    {
+      "resource_key": "anvil-test-1795796139-fa55beb5-867",
+      "rainstone": 0.013513,
+      "billing": 0.013581,
+      "difference": -6.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796142-41307c84-868",
+      "rainstone": 0.004276,
+      "billing": 0.004286,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796145-6ac13876-869",
+      "rainstone": 0.010084,
+      "billing": 0.010151,
+      "difference": -6.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796148-8303b24f-870",
+      "rainstone": 0.017755,
+      "billing": 0.017852,
+      "difference": -9.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796153-2fee727e-872",
+      "rainstone": 0.201375,
+      "billing": 0.201488,
+      "difference": -0.000113
+    },
+    {
+      "resource_key": "anvil-test-1795796178-3decf395-880",
+      "rainstone": 0.005646,
+      "billing": 0.005678,
+      "difference": -3.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796181-6abffc18-881",
+      "rainstone": 0.00546,
+      "billing": 0.005474,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796218-e5763481-895",
+      "rainstone": 0.029864,
+      "billing": 0.030018,
+      "difference": -0.000154
+    },
+    {
+      "resource_key": "anvil-test-1795796227-6654ae24-900",
+      "rainstone": 0.025817,
+      "billing": 0.025932,
+      "difference": -0.000115
+    },
+    {
+      "resource_key": "anvil-test-1795796230-5bc7dab1-904",
+      "rainstone": 0.003314,
+      "billing": 0.00333,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796236-8d975ca0-910",
+      "rainstone": 0.00262,
+      "billing": 0.002629,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796242-4db63fd2-917",
+      "rainstone": 0.003202,
+      "billing": 0.003236,
+      "difference": -3.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796263-1f3aa172-936",
+      "rainstone": 0.002665,
+      "billing": 0.002675,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796278-b266083e-942",
+      "rainstone": 0.026096,
+      "billing": 0.026268,
+      "difference": -0.000172
+    },
+    {
+      "resource_key": "anvil-test-1795796293-dc034686-947",
+      "rainstone": 0.017918,
+      "billing": 0.018081,
+      "difference": -0.000163
+    },
+    {
+      "resource_key": "anvil-test-1795796335-2beb402d-977",
+      "rainstone": 0.017846,
+      "billing": 0.017899,
+      "difference": -5.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796336-5a3cb609-978",
+      "rainstone": 0.027667,
+      "billing": 0.027774,
+      "difference": -0.000107
+    },
+    {
+      "resource_key": "anvil-test-1795796338-feb88d92-980",
+      "rainstone": 0.017483,
+      "billing": 0.017562,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796339-f0da3c19-981",
+      "rainstone": 0.004488,
+      "billing": 0.004514,
+      "difference": -2.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796340-3bb88805-982",
+      "rainstone": 0.023308,
+      "billing": 0.023373,
+      "difference": -6.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796344-20e6b6ac-984",
+      "rainstone": 0.004349,
+      "billing": 0.004375,
+      "difference": -2.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796346-d4a0543d-986",
+      "rainstone": 0.004509,
+      "billing": 0.004529,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796349-290e77c4-988",
+      "rainstone": 0.004388,
+      "billing": 0.004422,
+      "difference": -3.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796358-a7e2b4ae-993",
+      "rainstone": 0.013314,
+      "billing": 0.013425,
+      "difference": -0.000111
+    },
+    {
+      "resource_key": "anvil-test-1795796359-462bf925-995",
+      "rainstone": 0.003185,
+      "billing": 0.003201,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796362-af7785f8-997",
+      "rainstone": 0.002972,
+      "billing": 0.002992,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796363-062f7442-998",
+      "rainstone": 0.002829,
+      "billing": 0.002835,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796372-674d2c54-1006",
+      "rainstone": 0.00321,
+      "billing": 0.003224,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796372-cea6f828-1007",
+      "rainstone": 0.002465,
+      "billing": 0.002463,
+      "difference": 2e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796373-6fd50d5b-1008",
+      "rainstone": 0.006912,
+      "billing": 0.006928,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796374-6549e40d-1009",
+      "rainstone": 0.013675,
+      "billing": 0.013728,
+      "difference": -5.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796376-ebab3d05-1011",
+      "rainstone": 0.006689,
+      "billing": 0.006701,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796378-8424be79-1012",
+      "rainstone": 0.009745,
+      "billing": 0.009817,
+      "difference": -7.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796379-b5ee5532-1013",
+      "rainstone": 0.00563,
+      "billing": 0.005641,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796381-1e359ddc-1014",
+      "rainstone": 0.00953,
+      "billing": 0.00959,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796392-c8f81afb-1021",
+      "rainstone": 0.013394,
+      "billing": 0.013464,
+      "difference": -7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796393-5130f9fd-1022",
+      "rainstone": 0.007073,
+      "billing": 0.00709,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796399-a0e65c66-1026",
+      "rainstone": 0.009333,
+      "billing": 0.009388,
+      "difference": -5.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796402-e858b450-1028",
+      "rainstone": 0.006882,
+      "billing": 0.006892,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796410-a409ba54-1034",
+      "rainstone": 0.012597,
+      "billing": 0.012668,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796412-e5336afa-1035",
+      "rainstone": 0.014026,
+      "billing": 0.014121,
+      "difference": -9.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796413-51ea8539-1036",
+      "rainstone": 0.004106,
+      "billing": 0.004119,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796415-5309eb8f-1037",
+      "rainstone": 0.004331,
+      "billing": 0.004349,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796416-684a98bb-1038",
+      "rainstone": 0.004776,
+      "billing": 0.004804,
+      "difference": -2.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796429-60496d3f-1049",
+      "rainstone": 0.012861,
+      "billing": 0.012976,
+      "difference": -0.000115
+    },
+    {
+      "resource_key": "anvil-test-1795796437-5a592f2d-1056",
+      "rainstone": 0.008868,
+      "billing": 0.008951,
+      "difference": -8.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796440-d3259c71-1059",
+      "rainstone": 0.017489,
+      "billing": 0.017552,
+      "difference": -6.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796445-282b7faf-1062",
+      "rainstone": 0.018182,
+      "billing": 0.018275,
+      "difference": -9.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796445-32f87a77-1063",
+      "rainstone": 0.041569,
+      "billing": 0.041745,
+      "difference": -0.000176
+    },
+    {
+      "resource_key": "anvil-test-1795796447-2b039a3c-1064",
+      "rainstone": 0.039816,
+      "billing": 0.039972,
+      "difference": -0.000156
+    },
+    {
+      "resource_key": "anvil-test-1795796456-b1fae6bc-1071",
+      "rainstone": 0.004517,
+      "billing": 0.004529,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796459-3f8df1e6-1073",
+      "rainstone": 0.00454,
+      "billing": 0.004554,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796460-7d6ab483-1074",
+      "rainstone": 0.019934,
+      "billing": 0.019997,
+      "difference": -6.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796463-0da60c4b-1077",
+      "rainstone": 0.012419,
+      "billing": 0.0125,
+      "difference": -8.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796464-d30cb3a6-1078",
+      "rainstone": 0.002184,
+      "billing": 0.002191,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796465-2c88e6e8-1079",
+      "rainstone": 0.002259,
+      "billing": 0.002267,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796468-b4d5a2f1-1080",
+      "rainstone": 0.002178,
+      "billing": 0.00219,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796469-12ab9026-1081",
+      "rainstone": 0.012164,
+      "billing": 0.012254,
+      "difference": -9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796471-2ab6b503-1083",
+      "rainstone": 0.039475,
+      "billing": 0.039782,
+      "difference": -0.000307
+    },
+    {
+      "resource_key": "anvil-test-1795796472-3f242420-1084",
+      "rainstone": 0.024979,
+      "billing": 0.025212,
+      "difference": -0.000233
+    },
+    {
+      "resource_key": "anvil-test-1795796476-d7d0a0fc-1088",
+      "rainstone": 0.012081,
+      "billing": 0.012179,
+      "difference": -9.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796489-4e90db19-1096",
+      "rainstone": 0.019369,
+      "billing": 0.019425,
+      "difference": -5.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796490-4ef94aaf-1097",
+      "rainstone": 0.004277,
+      "billing": 0.004288,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796492-6bb5a870-1098",
+      "rainstone": 0.011173,
+      "billing": 0.011209,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796495-6ed26f01-1099",
+      "rainstone": 0.0111,
+      "billing": 0.011131,
+      "difference": -3.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796496-e396c817-1100",
+      "rainstone": 0.004214,
+      "billing": 0.004226,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796497-ff307655-1102",
+      "rainstone": 0.004298,
+      "billing": 0.004309,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796507-be8b14de-1109",
+      "rainstone": 0.013168,
+      "billing": 0.01326,
+      "difference": -9.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796512-a7e94f77-1114",
+      "rainstone": 0.015914,
+      "billing": 0.01597,
+      "difference": -5.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796516-47cbe256-1115",
+      "rainstone": 0.004259,
+      "billing": 0.00427,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796520-19f5bd50-1116",
+      "rainstone": 0.012811,
+      "billing": 0.012854,
+      "difference": -4.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796524-d91267d0-1119",
+      "rainstone": 0.063159,
+      "billing": 0.063199,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796526-81919327-1120",
+      "rainstone": 0.002146,
+      "billing": 0.002158,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796527-6f34e1e8-1121",
+      "rainstone": 0.056409,
+      "billing": 0.056484,
+      "difference": -7.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796528-45180034-1122",
+      "rainstone": 0.162095,
+      "billing": 0.162182,
+      "difference": -8.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796529-37c08137-1123",
+      "rainstone": 0.060409,
+      "billing": 0.060448,
+      "difference": -3.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796529-bd119c8b-1124",
+      "rainstone": 0.002437,
+      "billing": 0.002448,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796531-110fff57-1125",
+      "rainstone": 0.004232,
+      "billing": 0.004246,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796532-329243dc-1126",
+      "rainstone": 0.004247,
+      "billing": 0.004251,
+      "difference": -4e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796533-739b637a-1127",
+      "rainstone": 0.018097,
+      "billing": 0.018169,
+      "difference": -7.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796534-2e3a517d-1128",
+      "rainstone": 0.012611,
+      "billing": 0.01267,
+      "difference": -5.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796536-bea05876-1130",
+      "rainstone": 0.012279,
+      "billing": 0.012337,
+      "difference": -5.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796540-2d29c711-1135",
+      "rainstone": 0.018468,
+      "billing": 0.018573,
+      "difference": -0.000105
+    },
+    {
+      "resource_key": "anvil-test-1795796541-6af2c2bb-1136",
+      "rainstone": 0.012264,
+      "billing": 0.01232,
+      "difference": -5.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796545-ca28bd4e-1141",
+      "rainstone": 0.005608,
+      "billing": 0.005622,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796546-177b49c4-1142",
+      "rainstone": 0.00652,
+      "billing": 0.00654,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796547-846a60ea-1143",
+      "rainstone": 0.006662,
+      "billing": 0.006669,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796554-b662374f-1148",
+      "rainstone": 0.006763,
+      "billing": 0.006769,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796555-f1d84463-1149",
+      "rainstone": 0.006638,
+      "billing": 0.006645,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796557-81f5cf7d-1151",
+      "rainstone": 0.03994,
+      "billing": 0.040077,
+      "difference": -0.000137
+    },
+    {
+      "resource_key": "anvil-test-1795796565-a68323ca-1158",
+      "rainstone": 0.02748,
+      "billing": 0.027559,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796566-caaa2fbd-1159",
+      "rainstone": 0.013752,
+      "billing": 0.013811,
+      "difference": -5.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796567-dc27616f-1160",
+      "rainstone": 0.023799,
+      "billing": 0.023868,
+      "difference": -6.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796570-2c2f2296-1161",
+      "rainstone": 0.070497,
+      "billing": 0.070537,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796572-982e21b1-1163",
+      "rainstone": 0.1181,
+      "billing": 0.118132,
+      "difference": -3.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796573-5f1b1d22-1165",
+      "rainstone": 0.167968,
+      "billing": 0.168155,
+      "difference": -0.000187
+    },
+    {
+      "resource_key": "anvil-test-1795796575-1c25ff65-1167",
+      "rainstone": 0.005298,
+      "billing": 0.005313,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796576-3c38ce36-1168",
+      "rainstone": 0.019538,
+      "billing": 0.019749,
+      "difference": -0.000211
+    },
+    {
+      "resource_key": "anvil-test-1795796577-7c072141-1169",
+      "rainstone": 0.006516,
+      "billing": 0.006524,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796588-291bab58-1134",
+      "rainstone": 0.00226,
+      "billing": 0.002279,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796592-b3509f5c-1138",
+      "rainstone": 0.002322,
+      "billing": 0.002342,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796599-d03927df-1180",
+      "rainstone": 0.05965,
+      "billing": 0.059969,
+      "difference": -0.000319
+    },
+    {
+      "resource_key": "anvil-test-1795796601-1398ad49-1182",
+      "rainstone": 0.005791,
+      "billing": 0.005846,
+      "difference": -5.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796604-be4d24dd-1184",
+      "rainstone": 0.006152,
+      "billing": 0.00619,
+      "difference": -3.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796605-c862a5ee-1185",
+      "rainstone": 0.00314,
+      "billing": 0.003147,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796606-74966290-1186",
+      "rainstone": 0.006116,
+      "billing": 0.006148,
+      "difference": -3.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796608-20e26621-1188",
+      "rainstone": 0.006251,
+      "billing": 0.006278,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796614-4fa6db6c-1192",
+      "rainstone": 0.003063,
+      "billing": 0.003071,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796628-a45de3df-1200",
+      "rainstone": 0.025372,
+      "billing": 0.025495,
+      "difference": -0.000123
+    },
+    {
+      "resource_key": "anvil-test-1795796629-065576b8-1202",
+      "rainstone": 0.003212,
+      "billing": 0.003221,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796630-24404c4f-1203",
+      "rainstone": 0.002358,
+      "billing": 0.002374,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796645-cb126cda-1214",
+      "rainstone": 0.025417,
+      "billing": 0.025523,
+      "difference": -0.000106
+    },
+    {
+      "resource_key": "anvil-test-1795796647-76727fdf-1215",
+      "rainstone": 0.027604,
+      "billing": 0.027727,
+      "difference": -0.000123
+    },
+    {
+      "resource_key": "anvil-test-1795796662-073b839e-1224",
+      "rainstone": 0.03743,
+      "billing": 0.037583,
+      "difference": -0.000153
+    },
+    {
+      "resource_key": "anvil-test-1795796663-fefa0852-1225",
+      "rainstone": 0.027278,
+      "billing": 0.0274,
+      "difference": -0.000122
+    },
+    {
+      "resource_key": "anvil-test-1795796664-e1c3d85c-1226",
+      "rainstone": 0.038893,
+      "billing": 0.039209,
+      "difference": -0.000316
+    },
+    {
+      "resource_key": "anvil-test-1795796669-625ad316-1231",
+      "rainstone": 0.027894,
+      "billing": 0.028117,
+      "difference": -0.000223
+    },
+    {
+      "resource_key": "anvil-test-1795796680-d2b275bf-1240",
+      "rainstone": 0.018281,
+      "billing": 0.018427,
+      "difference": -0.000146
+    },
+    {
+      "resource_key": "anvil-test-1795796694-9d7e9ec5-1246",
+      "rainstone": 0.004848,
+      "billing": 0.004896,
+      "difference": -4.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796715-efd2f616-1263",
+      "rainstone": 0.003205,
+      "billing": 0.003219,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796718-29e677e8-1264",
+      "rainstone": 0.003028,
+      "billing": 0.003042,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796732-979e6533-1272",
+      "rainstone": 0.003083,
+      "billing": 0.003094,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796736-57ee7071-1276",
+      "rainstone": 0.003036,
+      "billing": 0.003042,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796737-c5c39abf-1277",
+      "rainstone": 0.004135,
+      "billing": 0.004164,
+      "difference": -2.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796744-c0ced632-1282",
+      "rainstone": 0.004096,
+      "billing": 0.004119,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796756-ee66ad34-1290",
+      "rainstone": 0.004689,
+      "billing": 0.00474,
+      "difference": -5.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796778-251fbc54-1305",
+      "rainstone": 0.01989,
+      "billing": 0.020026,
+      "difference": -0.000136
+    },
+    {
+      "resource_key": "anvil-test-1795796798-225f5b85-1317",
+      "rainstone": 0.01777,
+      "billing": 0.017913,
+      "difference": -0.000143
+    },
+    {
+      "resource_key": "anvil-test-1795796811-86dec495-1328",
+      "rainstone": 0.048221,
+      "billing": 0.048312,
+      "difference": -9.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796830-1cafc502-1338",
+      "rainstone": 0.00244,
+      "billing": 0.002448,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795796834-6ce92f0b-1342",
+      "rainstone": 0.017185,
+      "billing": 0.017285,
+      "difference": -0.0001
+    },
+    {
+      "resource_key": "anvil-test-1795796842-71f85acb-1347",
+      "rainstone": 0.013061,
+      "billing": 0.013123,
+      "difference": -6.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796845-3b3efa93-1350",
+      "rainstone": 0.009491,
+      "billing": 0.009529,
+      "difference": -3.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796853-c3a14e69-1355",
+      "rainstone": 0.019898,
+      "billing": 0.019986,
+      "difference": -8.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796873-5223edee-1370",
+      "rainstone": 0.008797,
+      "billing": 0.008859,
+      "difference": -6.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796879-49fefd36-1374",
+      "rainstone": 0.009903,
+      "billing": 0.009938,
+      "difference": -3.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796881-21675ea9-1376",
+      "rainstone": 0.016897,
+      "billing": 0.016956,
+      "difference": -5.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796882-d036be88-1377",
+      "rainstone": 0.008686,
+      "billing": 0.008713,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796884-a237f37c-1378",
+      "rainstone": 0.006777,
+      "billing": 0.006829,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796886-5e7a1a67-1379",
+      "rainstone": 0.006787,
+      "billing": 0.006829,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796896-c72c79d9-1387",
+      "rainstone": 0.012604,
+      "billing": 0.012687,
+      "difference": -8.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796897-f55a4f30-1388",
+      "rainstone": 0.016592,
+      "billing": 0.016711,
+      "difference": -0.000119
+    },
+    {
+      "resource_key": "anvil-test-1795796898-c2d6e110-1389",
+      "rainstone": 0.009022,
+      "billing": 0.009071,
+      "difference": -4.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796902-4c530d05-1392",
+      "rainstone": 0.01356,
+      "billing": 0.013639,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796914-85d48653-1400",
+      "rainstone": 0.014314,
+      "billing": 0.014356,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796976-5f1c0d5f-1442",
+      "rainstone": 0.005849,
+      "billing": 0.005863,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796980-b9a59787-1444",
+      "rainstone": 0.013836,
+      "billing": 0.013918,
+      "difference": -8.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795796981-bd0fd41c-1445",
+      "rainstone": 0.012633,
+      "billing": 0.012705,
+      "difference": -7.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797033-60d94692-1478",
+      "rainstone": 0.019698,
+      "billing": 0.019772,
+      "difference": -7.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797048-81ae5024-1486",
+      "rainstone": 0.006811,
+      "billing": 0.006824,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797068-87e53ec1-1499",
+      "rainstone": 0.019369,
+      "billing": 0.019448,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797071-84479644-1501",
+      "rainstone": 0.018162,
+      "billing": 0.018247,
+      "difference": -8.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797081-1bbd4e14-1508",
+      "rainstone": 0.004123,
+      "billing": 0.00414,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797082-558fe39e-1509",
+      "rainstone": 0.004316,
+      "billing": 0.004332,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797088-69fd054e-1513",
+      "rainstone": 0.013832,
+      "billing": 0.013907,
+      "difference": -7.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797098-b60545f8-1520",
+      "rainstone": 0.024346,
+      "billing": 0.024428,
+      "difference": -8.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797158-2177de71-1559",
+      "rainstone": 0.009407,
+      "billing": 0.009426,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797169-91438bf0-1566",
+      "rainstone": 0.006834,
+      "billing": 0.006849,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797177-2ef2d579-1572",
+      "rainstone": 0.018267,
+      "billing": 0.018349,
+      "difference": -8.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797195-58b99f6f-1583",
+      "rainstone": 0.004376,
+      "billing": 0.004391,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797206-99bd085b-1589",
+      "rainstone": 0.004144,
+      "billing": 0.004163,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797216-049fd521-1596",
+      "rainstone": 0.004445,
+      "billing": 0.004455,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797219-3501ed04-1597",
+      "rainstone": 0.012802,
+      "billing": 0.012855,
+      "difference": -5.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797239-b3ebbf8d-1610",
+      "rainstone": 0.006346,
+      "billing": 0.00636,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797240-7efafe1b-1611",
+      "rainstone": 0.004125,
+      "billing": 0.004141,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797241-94d9949d-1612",
+      "rainstone": 0.014259,
+      "billing": 0.014378,
+      "difference": -0.000119
+    },
+    {
+      "resource_key": "anvil-test-1795797243-453ecc45-1613",
+      "rainstone": 0.004252,
+      "billing": 0.004266,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797245-59a36062-1614",
+      "rainstone": 0.013034,
+      "billing": 0.013097,
+      "difference": -6.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797246-74558dc7-1615",
+      "rainstone": 0.012463,
+      "billing": 0.012505,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797250-d6a42b42-1618",
+      "rainstone": 0.01096,
+      "billing": 0.011011,
+      "difference": -5.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797255-6b364512-1621",
+      "rainstone": 0.008079,
+      "billing": 0.008119,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797256-34e8f177-1622",
+      "rainstone": 0.012719,
+      "billing": 0.012776,
+      "difference": -5.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797265-b4f691fe-1628",
+      "rainstone": 0.014046,
+      "billing": 0.014098,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797275-f020991c-1635",
+      "rainstone": 0.004331,
+      "billing": 0.004346,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797276-c3b1685f-1636",
+      "rainstone": 0.008613,
+      "billing": 0.008691,
+      "difference": -7.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797278-4fb5da81-1637",
+      "rainstone": 0.018755,
+      "billing": 0.018843,
+      "difference": -8.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797300-3d8acb23-1650",
+      "rainstone": 0.014114,
+      "billing": 0.014146,
+      "difference": -3.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797309-640318f5-1656",
+      "rainstone": 0.006993,
+      "billing": 0.007011,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797311-6464afeb-1657",
+      "rainstone": 0.007197,
+      "billing": 0.007217,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797312-670c77f1-1658",
+      "rainstone": 0.0068,
+      "billing": 0.006825,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797314-1c25833f-1660",
+      "rainstone": 0.006968,
+      "billing": 0.007031,
+      "difference": -6.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797317-eac88351-1661",
+      "rainstone": 0.006947,
+      "billing": 0.006974,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797331-63189c54-1671",
+      "rainstone": 0.018977,
+      "billing": 0.019099,
+      "difference": -0.000122
+    },
+    {
+      "resource_key": "anvil-test-1795797338-fa4edcb3-1675",
+      "rainstone": 0.005917,
+      "billing": 0.005929,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797339-c66acf14-1676",
+      "rainstone": 0.005657,
+      "billing": 0.005677,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797341-916399b1-1677",
+      "rainstone": 0.002349,
+      "billing": 0.002355,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795797343-dd04322e-1678",
+      "rainstone": 0.00663,
+      "billing": 0.006669,
+      "difference": -3.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797344-3286c4db-1679",
+      "rainstone": 0.002419,
+      "billing": 0.002447,
+      "difference": -2.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797345-2adeffa3-1680",
+      "rainstone": 0.005672,
+      "billing": 0.005682,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797347-4f3c8b68-1681",
+      "rainstone": 0.002549,
+      "billing": 0.002568,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797353-8316123c-1685",
+      "rainstone": 0.005651,
+      "billing": 0.005661,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797355-9a354bb8-1686",
+      "rainstone": 0.020721,
+      "billing": 0.020816,
+      "difference": -9.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797366-7c8d03e4-1694",
+      "rainstone": 0.029733,
+      "billing": 0.0299,
+      "difference": -0.000167
+    },
+    {
+      "resource_key": "anvil-test-1795797373-69fea6de-1698",
+      "rainstone": 0.002667,
+      "billing": 0.002677,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797376-adec587f-1700",
+      "rainstone": 0.005823,
+      "billing": 0.005843,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797389-d42b725d-1706",
+      "rainstone": 0.029027,
+      "billing": 0.029139,
+      "difference": -0.000112
+    },
+    {
+      "resource_key": "anvil-test-1795797394-8228a3a6-1709",
+      "rainstone": 0.021278,
+      "billing": 0.021392,
+      "difference": -0.000114
+    },
+    {
+      "resource_key": "anvil-test-1795797402-c1cf0e40-1714",
+      "rainstone": 0.007068,
+      "billing": 0.007078,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797403-90a03120-1715",
+      "rainstone": 0.004432,
+      "billing": 0.004467,
+      "difference": -3.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797404-fd04962a-1716",
+      "rainstone": 0.003135,
+      "billing": 0.003158,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797406-549c09d1-1717",
+      "rainstone": 0.030764,
+      "billing": 0.030932,
+      "difference": -0.000168
+    },
+    {
+      "resource_key": "anvil-test-1795797408-d16060d1-1718",
+      "rainstone": 0.030668,
+      "billing": 0.030787,
+      "difference": -0.000119
+    },
+    {
+      "resource_key": "anvil-test-1795797410-452e7ead-1719",
+      "rainstone": 0.024857,
+      "billing": 0.024902,
+      "difference": -4.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797412-b56f486b-1721",
+      "rainstone": 0.021203,
+      "billing": 0.021302,
+      "difference": -9.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797420-8624ca34-1726",
+      "rainstone": 0.027864,
+      "billing": 0.028072,
+      "difference": -0.000208
+    },
+    {
+      "resource_key": "anvil-test-1795797422-9b69c889-1727",
+      "rainstone": 0.019748,
+      "billing": 0.019873,
+      "difference": -0.000125
+    },
+    {
+      "resource_key": "anvil-test-1795797423-93f86adc-1728",
+      "rainstone": 0.003234,
+      "billing": 0.003245,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797426-2f21fdff-1729",
+      "rainstone": 0.002989,
+      "billing": 0.003,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797427-22e384d9-1730",
+      "rainstone": 0.003001,
+      "billing": 0.003018,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797428-aed3c37b-1731",
+      "rainstone": 0.004593,
+      "billing": 0.004618,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797429-80ddcd34-1732",
+      "rainstone": 0.002339,
+      "billing": 0.002355,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797431-c1742499-1733",
+      "rainstone": 0.004853,
+      "billing": 0.004892,
+      "difference": -3.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797433-0b679acb-1734",
+      "rainstone": 0.002225,
+      "billing": 0.002235,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797434-4b746429-1735",
+      "rainstone": 0.002161,
+      "billing": 0.002173,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797436-6b4ce6d2-1736",
+      "rainstone": 0.00228,
+      "billing": 0.002293,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797442-92636cc8-1741",
+      "rainstone": 0.0055,
+      "billing": 0.005517,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797445-f34e8464-1744",
+      "rainstone": 0.040638,
+      "billing": 0.040778,
+      "difference": -0.00014
+    },
+    {
+      "resource_key": "anvil-test-1795797483-04cf61fa-1766",
+      "rainstone": 0.015438,
+      "billing": 0.015511,
+      "difference": -7.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797485-81d31bbf-1767",
+      "rainstone": 0.014121,
+      "billing": 0.01419,
+      "difference": -6.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797487-2fc45fa7-1768",
+      "rainstone": 0.010453,
+      "billing": 0.010532,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797489-0a6e02ba-1769",
+      "rainstone": 0.009892,
+      "billing": 0.009936,
+      "difference": -4.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797491-b1ccab0b-1770",
+      "rainstone": 0.006849,
+      "billing": 0.006891,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797493-0d4bd62a-1771",
+      "rainstone": 0.017231,
+      "billing": 0.017298,
+      "difference": -6.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797494-40d1eccb-1772",
+      "rainstone": 0.006695,
+      "billing": 0.006731,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797497-b39dc576-1774",
+      "rainstone": 0.009273,
+      "billing": 0.009346,
+      "difference": -7.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797500-8641db16-1776",
+      "rainstone": 0.024596,
+      "billing": 0.024686,
+      "difference": -9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797501-1120f395-1777",
+      "rainstone": 0.012738,
+      "billing": 0.01283,
+      "difference": -9.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797504-0b3f859d-1779",
+      "rainstone": 0.06041,
+      "billing": 0.06045,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797506-4fd01186-1780",
+      "rainstone": 0.008267,
+      "billing": 0.008304,
+      "difference": -3.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797510-c91529ab-1783",
+      "rainstone": 0.022296,
+      "billing": 0.022378,
+      "difference": -8.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797512-bac51ce7-1784",
+      "rainstone": 0.013411,
+      "billing": 0.013486,
+      "difference": -7.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797514-129df479-1785",
+      "rainstone": 0.056865,
+      "billing": 0.056925,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797518-c863261d-1787",
+      "rainstone": 0.012977,
+      "billing": 0.013039,
+      "difference": -6.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797519-c6cb3ad6-1788",
+      "rainstone": 0.011997,
+      "billing": 0.012133,
+      "difference": -0.000136
+    },
+    {
+      "resource_key": "anvil-test-1795797522-e320d72c-1789",
+      "rainstone": 0.016363,
+      "billing": 0.016424,
+      "difference": -6.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797525-b4a54beb-1790",
+      "rainstone": 0.013533,
+      "billing": 0.013585,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797534-eacf8781-1796",
+      "rainstone": 0.017833,
+      "billing": 0.017883,
+      "difference": -5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797538-6c87c354-1798",
+      "rainstone": 0.016932,
+      "billing": 0.016985,
+      "difference": -5.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797562-667f59d1-1808",
+      "rainstone": 0.00552,
+      "billing": 0.005535,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797586-9c184d3d-1757",
+      "rainstone": 0.196929,
+      "billing": 0.196934,
+      "difference": -5e-06
+    },
+    {
+      "resource_key": "anvil-test-1795797595-e7640dc6-1824",
+      "rainstone": 0.004204,
+      "billing": 0.004222,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797598-5905bd22-1825",
+      "rainstone": 0.004372,
+      "billing": 0.004393,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797635-08ea6d1d-1844",
+      "rainstone": 0.006901,
+      "billing": 0.006915,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797652-2a624eeb-1852",
+      "rainstone": 0.006645,
+      "billing": 0.006668,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797666-e561d269-1860",
+      "rainstone": 0.013064,
+      "billing": 0.013219,
+      "difference": -0.000155
+    },
+    {
+      "resource_key": "anvil-test-1795797673-07022207-1864",
+      "rainstone": 0.004303,
+      "billing": 0.004325,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797674-f757a125-1865",
+      "rainstone": 0.004232,
+      "billing": 0.004246,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797696-bc918d11-1876",
+      "rainstone": 0.013234,
+      "billing": 0.013278,
+      "difference": -4.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797697-5bbf7be1-1877",
+      "rainstone": 0.012803,
+      "billing": 0.012856,
+      "difference": -5.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797709-b29e8736-1884",
+      "rainstone": 0.01428,
+      "billing": 0.01434,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797724-4e774b65-1892",
+      "rainstone": 0.009098,
+      "billing": 0.009123,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797734-15fd9a24-1898",
+      "rainstone": 0.006779,
+      "billing": 0.006804,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797811-95ebee01-1939",
+      "rainstone": 0.006865,
+      "billing": 0.006887,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797814-b1e7b97d-1940",
+      "rainstone": 0.008648,
+      "billing": 0.008663,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797815-c448bdc7-1941",
+      "rainstone": 0.008784,
+      "billing": 0.008799,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797817-0af2a9c5-1942",
+      "rainstone": 0.009663,
+      "billing": 0.009679,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797819-06619de8-1944",
+      "rainstone": 0.010047,
+      "billing": 0.010074,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797825-223b5a42-1947",
+      "rainstone": 0.006579,
+      "billing": 0.006541,
+      "difference": 3.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797838-01cff0a6-1954",
+      "rainstone": 0.005678,
+      "billing": 0.005758,
+      "difference": -8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797891-7b2add94-1982",
+      "rainstone": 0.006613,
+      "billing": 0.006642,
+      "difference": -2.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797898-a13f7d72-1985",
+      "rainstone": 0.111756,
+      "billing": 0.111931,
+      "difference": -0.000175
+    },
+    {
+      "resource_key": "anvil-test-1795797900-b6077452-1986",
+      "rainstone": 0.005945,
+      "billing": 0.005992,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797909-bd3d9e45-1991",
+      "rainstone": 0.003042,
+      "billing": 0.003055,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797910-b232c173-1992",
+      "rainstone": 0.004492,
+      "billing": 0.004528,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797915-b9f9edcb-1994",
+      "rainstone": 0.156469,
+      "billing": 0.156614,
+      "difference": -0.000145
+    },
+    {
+      "resource_key": "anvil-test-1795797963-944e5162-2018",
+      "rainstone": 0.009487,
+      "billing": 0.009543,
+      "difference": -5.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797965-08e263b6-2019",
+      "rainstone": 0.009318,
+      "billing": 0.009361,
+      "difference": -4.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797970-aa34c279-2021",
+      "rainstone": 0.009508,
+      "billing": 0.009558,
+      "difference": -5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797971-9a6bf071-2022",
+      "rainstone": 0.008973,
+      "billing": 0.009011,
+      "difference": -3.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797973-fc514717-2023",
+      "rainstone": 0.002856,
+      "billing": 0.002871,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797983-2e5d91c5-2028",
+      "rainstone": 0.003094,
+      "billing": 0.003095,
+      "difference": -1e-06
+    },
+    {
+      "resource_key": "anvil-test-1795797986-269d7c27-2030",
+      "rainstone": 0.035297,
+      "billing": 0.035452,
+      "difference": -0.000155
+    },
+    {
+      "resource_key": "anvil-test-1795797995-4d65c4ca-2034",
+      "rainstone": 0.003181,
+      "billing": 0.003198,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795797998-e14dc4e6-2035",
+      "rainstone": 0.00451,
+      "billing": 0.004532,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798000-c0ab83f9-2036",
+      "rainstone": 0.02483,
+      "billing": 0.02501,
+      "difference": -0.00018
+    },
+    {
+      "resource_key": "anvil-test-1795798004-8b125c4a-2039",
+      "rainstone": 0.00545,
+      "billing": 0.00546,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798007-68e79512-2040",
+      "rainstone": 0.00441,
+      "billing": 0.004437,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798009-8a7cc3b0-2041",
+      "rainstone": 0.002208,
+      "billing": 0.002221,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798010-c4a9c424-2042",
+      "rainstone": 0.005364,
+      "billing": 0.005374,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798012-834eb2e4-2043",
+      "rainstone": 0.002241,
+      "billing": 0.002251,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798014-c23b8b8e-2044",
+      "rainstone": 0.002138,
+      "billing": 0.002146,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798018-c48dcad4-2046",
+      "rainstone": 0.005478,
+      "billing": 0.005495,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798020-8e261e7d-2047",
+      "rainstone": 0.009277,
+      "billing": 0.009327,
+      "difference": -5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798021-e97ffb2e-2048",
+      "rainstone": 0.009374,
+      "billing": 0.009421,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798025-6ca53025-2049",
+      "rainstone": 0.004279,
+      "billing": 0.004318,
+      "difference": -3.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798026-e6644499-2050",
+      "rainstone": 0.009792,
+      "billing": 0.009875,
+      "difference": -8.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798028-9083baed-2051",
+      "rainstone": 0.009497,
+      "billing": 0.009544,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798030-8c13f205-2052",
+      "rainstone": 0.012657,
+      "billing": 0.012689,
+      "difference": -3.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798031-4f9891a4-2053",
+      "rainstone": 0.012529,
+      "billing": 0.012567,
+      "difference": -3.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798034-eff2d52c-2054",
+      "rainstone": 0.012523,
+      "billing": 0.01255,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798036-4a0a37d6-2055",
+      "rainstone": 0.012823,
+      "billing": 0.01285,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798037-ff86f21c-2056",
+      "rainstone": 0.006408,
+      "billing": 0.006516,
+      "difference": -0.000108
+    },
+    {
+      "resource_key": "anvil-test-1795798075-ca1e6e05-2073",
+      "rainstone": 0.010425,
+      "billing": 0.010456,
+      "difference": -3.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798080-8bada249-2075",
+      "rainstone": 0.010454,
+      "billing": 0.010492,
+      "difference": -3.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798081-a68f5816-2076",
+      "rainstone": 0.010037,
+      "billing": 0.010084,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798086-a607fd9c-2078",
+      "rainstone": 0.009985,
+      "billing": 0.010021,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798102-bfcb2df0-2085",
+      "rainstone": 0.00691,
+      "billing": 0.006928,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798125-1d114144-2095",
+      "rainstone": 0.010148,
+      "billing": 0.010196,
+      "difference": -4.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798127-0baa7d9b-2096",
+      "rainstone": 0.01314,
+      "billing": 0.013204,
+      "difference": -6.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798129-e9e9a044-2097",
+      "rainstone": 0.01035,
+      "billing": 0.010408,
+      "difference": -5.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798134-33bea5c8-2100",
+      "rainstone": 0.002276,
+      "billing": 0.002283,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798136-583e1e60-2101",
+      "rainstone": 0.00216,
+      "billing": 0.002172,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798137-6667cb19-2102",
+      "rainstone": 0.002153,
+      "billing": 0.002172,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798138-d8294656-2103",
+      "rainstone": 0.011714,
+      "billing": 0.01179,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798141-850b777c-2104",
+      "rainstone": 0.012426,
+      "billing": 0.01251,
+      "difference": -8.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798143-cc4f816a-2105",
+      "rainstone": 0.002182,
+      "billing": 0.002188,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798147-6041730b-2108",
+      "rainstone": 0.026609,
+      "billing": 0.02668,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798151-09270f4f-2109",
+      "rainstone": 0.024823,
+      "billing": 0.024964,
+      "difference": -0.000141
+    },
+    {
+      "resource_key": "anvil-test-1795798153-73f4bf08-2110",
+      "rainstone": 0.020127,
+      "billing": 0.020237,
+      "difference": -0.00011
+    },
+    {
+      "resource_key": "anvil-test-1795798162-609b04d1-2115",
+      "rainstone": 0.022054,
+      "billing": 0.022182,
+      "difference": -0.000128
+    },
+    {
+      "resource_key": "anvil-test-1795798177-152c433a-2123",
+      "rainstone": 0.016197,
+      "billing": 0.016258,
+      "difference": -6.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798179-006373c3-2124",
+      "rainstone": 0.035464,
+      "billing": 0.035638,
+      "difference": -0.000174
+    },
+    {
+      "resource_key": "anvil-test-1795798180-5e805013-2125",
+      "rainstone": 0.031987,
+      "billing": 0.032113,
+      "difference": -0.000126
+    },
+    {
+      "resource_key": "anvil-test-1795798185-f5085aee-2127",
+      "rainstone": 0.03441,
+      "billing": 0.034678,
+      "difference": -0.000268
+    },
+    {
+      "resource_key": "anvil-test-1795798186-21cead66-2128",
+      "rainstone": 0.034098,
+      "billing": 0.034231,
+      "difference": -0.000133
+    },
+    {
+      "resource_key": "anvil-test-1795798204-a50436e3-2138",
+      "rainstone": 0.021254,
+      "billing": 0.021407,
+      "difference": -0.000153
+    },
+    {
+      "resource_key": "anvil-test-1795798210-c9b1294d-2141",
+      "rainstone": 0.020424,
+      "billing": 0.020526,
+      "difference": -0.000102
+    },
+    {
+      "resource_key": "anvil-test-1795798216-3d404afe-2144",
+      "rainstone": 0.019781,
+      "billing": 0.019902,
+      "difference": -0.000121
+    },
+    {
+      "resource_key": "anvil-test-1795798218-b7edecfc-2145",
+      "rainstone": 0.020023,
+      "billing": 0.020143,
+      "difference": -0.00012
+    },
+    {
+      "resource_key": "anvil-test-1795798227-197855e6-2150",
+      "rainstone": 0.005308,
+      "billing": 0.005337,
+      "difference": -2.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798228-46513752-2151",
+      "rainstone": 0.004131,
+      "billing": 0.004146,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798269-6691a7c6-2168",
+      "rainstone": 0.002456,
+      "billing": 0.002477,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798270-1d9e35e1-2169",
+      "rainstone": 0.002574,
+      "billing": 0.002583,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798272-646d7829-2170",
+      "rainstone": 0.002529,
+      "billing": 0.002539,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798279-a08e0c1c-2174",
+      "rainstone": 0.004071,
+      "billing": 0.004074,
+      "difference": -3e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798285-8956a0b1-2177",
+      "rainstone": 0.002448,
+      "billing": 0.002449,
+      "difference": -1e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798369-558eef0d-2218",
+      "rainstone": 0.006808,
+      "billing": 0.006824,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798461-5f87d6bc-2263",
+      "rainstone": 0.010283,
+      "billing": 0.010316,
+      "difference": -3.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798496-14777c82-2281",
+      "rainstone": 0.009279,
+      "billing": 0.009331,
+      "difference": -5.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798514-8a4cbd46-2290",
+      "rainstone": 0.009575,
+      "billing": 0.009619,
+      "difference": -4.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798517-147760a6-2291",
+      "rainstone": 0.01012,
+      "billing": 0.01018,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798519-ceb1b15f-2292",
+      "rainstone": 0.008915,
+      "billing": 0.008948,
+      "difference": -3.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798521-4aa6b964-2293",
+      "rainstone": 0.00693,
+      "billing": 0.006953,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798527-d30c9777-2296",
+      "rainstone": 0.006317,
+      "billing": 0.006381,
+      "difference": -6.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798544-63e6b837-2305",
+      "rainstone": 0.006708,
+      "billing": 0.006727,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798546-dc4318b5-2306",
+      "rainstone": 0.00842,
+      "billing": 0.008435,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798550-c8aa3ac3-2308",
+      "rainstone": 0.007599,
+      "billing": 0.007613,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798553-df0498ef-2309",
+      "rainstone": 0.00295,
+      "billing": 0.002971,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798554-14018e58-2310",
+      "rainstone": 0.006325,
+      "billing": 0.00638,
+      "difference": -5.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798559-097113f5-2312",
+      "rainstone": 0.008304,
+      "billing": 0.008325,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798561-9320045f-2313",
+      "rainstone": 0.007983,
+      "billing": 0.008008,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798562-3c6e4b3e-2314",
+      "rainstone": 0.006213,
+      "billing": 0.006238,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798617-4ca4506a-2341",
+      "rainstone": 0.004861,
+      "billing": 0.004865,
+      "difference": -4e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798631-6d846472-2348",
+      "rainstone": 0.002919,
+      "billing": 0.002934,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798633-e4a82bae-2349",
+      "rainstone": 0.002892,
+      "billing": 0.00291,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798636-86217afc-2351",
+      "rainstone": 0.004199,
+      "billing": 0.004209,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798678-edd04535-2371",
+      "rainstone": 0.009185,
+      "billing": 0.009252,
+      "difference": -6.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798681-1928178f-2372",
+      "rainstone": 0.008287,
+      "billing": 0.008341,
+      "difference": -5.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798683-50daf405-2373",
+      "rainstone": 0.008584,
+      "billing": 0.008631,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798685-f7f900f7-2374",
+      "rainstone": 0.008111,
+      "billing": 0.008159,
+      "difference": -4.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798775-50aa764d-2413",
+      "rainstone": 0.004037,
+      "billing": 0.004044,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798786-129c89c7-2418",
+      "rainstone": 0.002994,
+      "billing": 0.003017,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798791-b7b29f2f-2420",
+      "rainstone": 0.003873,
+      "billing": 0.003878,
+      "difference": -5e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798793-874dfcb1-2421",
+      "rainstone": 0.013577,
+      "billing": 0.013649,
+      "difference": -7.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798795-e53500e5-2422",
+      "rainstone": 0.006521,
+      "billing": 0.006546,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798797-1f77e28e-2423",
+      "rainstone": 0.012362,
+      "billing": 0.012438,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798800-4964c379-2424",
+      "rainstone": 0.011942,
+      "billing": 0.012011,
+      "difference": -6.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798805-e7bce323-2427",
+      "rainstone": 0.012522,
+      "billing": 0.012584,
+      "difference": -6.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798811-7399db83-2429",
+      "rainstone": 0.009061,
+      "billing": 0.009102,
+      "difference": -4.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798813-f1b78685-2430",
+      "rainstone": 0.008602,
+      "billing": 0.008663,
+      "difference": -6.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798819-f757f781-2432",
+      "rainstone": 0.00823,
+      "billing": 0.008295,
+      "difference": -6.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798825-9451d8c0-2435",
+      "rainstone": 0.008681,
+      "billing": 0.008732,
+      "difference": -5.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798828-b278e135-2436",
+      "rainstone": 0.018732,
+      "billing": 0.01876,
+      "difference": -2.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798830-cb885d8b-2437",
+      "rainstone": 0.007858,
+      "billing": 0.007898,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798833-e8edba25-2439",
+      "rainstone": 0.008081,
+      "billing": 0.008118,
+      "difference": -3.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798840-938bb383-2442",
+      "rainstone": 0.005254,
+      "billing": 0.005271,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798842-7eef6255-2443",
+      "rainstone": 0.006599,
+      "billing": 0.006622,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798845-ba5a06e8-2444",
+      "rainstone": 0.005393,
+      "billing": 0.005399,
+      "difference": -6e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798847-6a871efa-2445",
+      "rainstone": 0.008684,
+      "billing": 0.00873,
+      "difference": -4.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798849-1bed5649-2446",
+      "rainstone": 0.00822,
+      "billing": 0.008246,
+      "difference": -2.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798853-e9edc37d-2448",
+      "rainstone": 0.002269,
+      "billing": 0.002279,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798856-e03a0356-2450",
+      "rainstone": 0.00625,
+      "billing": 0.006274,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798858-47e106fa-2451",
+      "rainstone": 0.006113,
+      "billing": 0.006136,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798864-c394fcc0-2454",
+      "rainstone": 0.003034,
+      "billing": 0.003041,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798869-1b1a84eb-2456",
+      "rainstone": 0.00849,
+      "billing": 0.008512,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798876-2ba1bf0c-2459",
+      "rainstone": 0.002969,
+      "billing": 0.002978,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798881-7e0ef32c-2462",
+      "rainstone": 0.003034,
+      "billing": 0.003041,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795798885-cb3df0f9-2463",
+      "rainstone": 0.008914,
+      "billing": 0.008956,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798886-6293d576-2464",
+      "rainstone": 0.01286,
+      "billing": 0.012899,
+      "difference": -3.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798905-c911192c-2473",
+      "rainstone": 0.009688,
+      "billing": 0.009725,
+      "difference": -3.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798907-bad2d179-2474",
+      "rainstone": 0.020276,
+      "billing": 0.020406,
+      "difference": -0.00013
+    },
+    {
+      "resource_key": "anvil-test-1795798910-c6a91e37-2475",
+      "rainstone": 0.009349,
+      "billing": 0.009419,
+      "difference": -7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798912-b2f321c4-2476",
+      "rainstone": 0.019766,
+      "billing": 0.019872,
+      "difference": -0.000106
+    },
+    {
+      "resource_key": "anvil-test-1795798930-748ae72a-2486",
+      "rainstone": 0.006561,
+      "billing": 0.00658,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798947-9545736d-2494",
+      "rainstone": 0.019036,
+      "billing": 0.019145,
+      "difference": -0.000109
+    },
+    {
+      "resource_key": "anvil-test-1795798952-4296dd7c-2496",
+      "rainstone": 0.03291,
+      "billing": 0.033021,
+      "difference": -0.000111
+    },
+    {
+      "resource_key": "anvil-test-1795798953-16ced468-2497",
+      "rainstone": 0.031936,
+      "billing": 0.032039,
+      "difference": -0.000103
+    },
+    {
+      "resource_key": "anvil-test-1795798957-1684f69c-2499",
+      "rainstone": 0.007914,
+      "billing": 0.00793,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798962-1e6e6f57-2501",
+      "rainstone": 0.009691,
+      "billing": 0.009724,
+      "difference": -3.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798972-35bb9320-2505",
+      "rainstone": 0.007976,
+      "billing": 0.007993,
+      "difference": -1.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798981-3633780a-2509",
+      "rainstone": 0.009989,
+      "billing": 0.010014,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798983-e4895706-2510",
+      "rainstone": 0.002346,
+      "billing": 0.002357,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795798986-e02920d7-2483",
+      "rainstone": 0.034108,
+      "billing": 0.034291,
+      "difference": -0.000183
+    },
+    {
+      "resource_key": "anvil-test-1795798989-e254eb2b-2488",
+      "rainstone": 0.032888,
+      "billing": 0.033057,
+      "difference": -0.000169
+    },
+    {
+      "resource_key": "anvil-test-1795799019-9798cb1c-2524",
+      "rainstone": 0.0133,
+      "billing": 0.013369,
+      "difference": -6.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799022-fd2c0840-2525",
+      "rainstone": 0.014733,
+      "billing": 0.014838,
+      "difference": -0.000105
+    },
+    {
+      "resource_key": "anvil-test-1795799029-9a3dd3c6-2528",
+      "rainstone": 0.01287,
+      "billing": 0.012988,
+      "difference": -0.000118
+    },
+    {
+      "resource_key": "anvil-test-1795799034-94568337-2529",
+      "rainstone": 0.013701,
+      "billing": 0.013818,
+      "difference": -0.000117
+    },
+    {
+      "resource_key": "anvil-test-1795799042-1ec52dbb-2532",
+      "rainstone": 0.00424,
+      "billing": 0.004248,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799048-d6e3bbbf-2535",
+      "rainstone": 0.018096,
+      "billing": 0.018203,
+      "difference": -0.000107
+    },
+    {
+      "resource_key": "anvil-test-1795799051-058d22cb-2536",
+      "rainstone": 0.017022,
+      "billing": 0.017104,
+      "difference": -8.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799053-0ceced0c-2537",
+      "rainstone": 0.017528,
+      "billing": 0.017609,
+      "difference": -8.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799057-05c16dc3-2539",
+      "rainstone": 0.018557,
+      "billing": 0.018607,
+      "difference": -5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799148-38bb04a0-2578",
+      "rainstone": 0.006468,
+      "billing": 0.006481,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799155-36337489-2581",
+      "rainstone": 0.009228,
+      "billing": 0.009299,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799190-9bf2ebed-2596",
+      "rainstone": 0.008663,
+      "billing": 0.008707,
+      "difference": -4.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799194-3558f2f8-2598",
+      "rainstone": 0.008429,
+      "billing": 0.008476,
+      "difference": -4.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799203-58ad3ae9-2602",
+      "rainstone": 0.012612,
+      "billing": 0.012688,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799217-7c7209d1-2608",
+      "rainstone": 0.012177,
+      "billing": 0.012232,
+      "difference": -5.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799227-119c6ae5-2612",
+      "rainstone": 0.013489,
+      "billing": 0.013512,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799252-8506235b-2609",
+      "rainstone": 0.00283,
+      "billing": 0.002829,
+      "difference": 1e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799252-ae84913c-2610",
+      "rainstone": 0.002096,
+      "billing": 0.0021,
+      "difference": -4e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799262-c8b9b2d4-2627",
+      "rainstone": 0.008364,
+      "billing": 0.008388,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799266-b7e95c37-2628",
+      "rainstone": 0.018108,
+      "billing": 0.01818,
+      "difference": -7.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799268-daa48b59-2629",
+      "rainstone": 0.018328,
+      "billing": 0.018472,
+      "difference": -0.000144
+    },
+    {
+      "resource_key": "anvil-test-1795799270-4db9bd13-2618",
+      "rainstone": 0.002166,
+      "billing": 0.002173,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799270-e73ec91b-2630",
+      "rainstone": 0.017409,
+      "billing": 0.017485,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799272-4c8d7430-2617",
+      "rainstone": 0.002059,
+      "billing": 0.002068,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799272-7a46c3e6-2631",
+      "rainstone": 0.017262,
+      "billing": 0.017317,
+      "difference": -5.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799273-b9945f78-2616",
+      "rainstone": 0.002203,
+      "billing": 0.002218,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799284-2a06a041-2636",
+      "rainstone": 0.003118,
+      "billing": 0.003138,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799286-9f86df8e-2637",
+      "rainstone": 0.003213,
+      "billing": 0.003226,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799329-22881535-2656",
+      "rainstone": 0.007818,
+      "billing": 0.007839,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799369-80cedea4-2673",
+      "rainstone": 0.006514,
+      "billing": 0.006522,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799469-a688ef3f-2714",
+      "rainstone": 0.00395,
+      "billing": 0.003965,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799490-00ce7c92-2723",
+      "rainstone": 0.00283,
+      "billing": 0.002851,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799516-c0cc6881-2734",
+      "rainstone": 0.013135,
+      "billing": 0.013257,
+      "difference": -0.000122
+    },
+    {
+      "resource_key": "anvil-test-1795799542-e87350bf-2745",
+      "rainstone": 0.012239,
+      "billing": 0.012315,
+      "difference": -7.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799545-2e971e05-2746",
+      "rainstone": 0.012423,
+      "billing": 0.012539,
+      "difference": -0.000116
+    },
+    {
+      "resource_key": "anvil-test-1795799549-1558fbec-2748",
+      "rainstone": 0.012491,
+      "billing": 0.01255,
+      "difference": -5.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799561-b4ff80f7-2753",
+      "rainstone": 0.008065,
+      "billing": 0.008084,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799572-d2743fac-2758",
+      "rainstone": 0.002069,
+      "billing": 0.002081,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799584-3f479456-2763",
+      "rainstone": 0.002168,
+      "billing": 0.002175,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799596-615160f1-2768",
+      "rainstone": 0.006601,
+      "billing": 0.006622,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799598-7e2a24a1-2769",
+      "rainstone": 0.004467,
+      "billing": 0.004475,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799605-e8a47479-2772",
+      "rainstone": 0.011868,
+      "billing": 0.011967,
+      "difference": -9.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799607-e8b02ac4-2773",
+      "rainstone": 0.012388,
+      "billing": 0.012506,
+      "difference": -0.000118
+    },
+    {
+      "resource_key": "anvil-test-1795799614-3d87581e-2776",
+      "rainstone": 0.012472,
+      "billing": 0.012539,
+      "difference": -6.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799617-2f537558-2777",
+      "rainstone": 0.011941,
+      "billing": 0.012001,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799628-518a80cf-2782",
+      "rainstone": 0.004234,
+      "billing": 0.004247,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799633-290e6624-2784",
+      "rainstone": 0.005197,
+      "billing": 0.005213,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799697-03474207-2710",
+      "rainstone": 0.003881,
+      "billing": 0.00389,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799709-944e5eea-2814",
+      "rainstone": 0.031221,
+      "billing": 0.031342,
+      "difference": -0.000121
+    },
+    {
+      "resource_key": "anvil-test-1795799713-18b1af3b-2816",
+      "rainstone": 0.032376,
+      "billing": 0.03249,
+      "difference": -0.000114
+    },
+    {
+      "resource_key": "anvil-test-1795799717-c60f0f49-2817",
+      "rainstone": 0.032982,
+      "billing": 0.033138,
+      "difference": -0.000156
+    },
+    {
+      "resource_key": "anvil-test-1795799721-4dd59511-2819",
+      "rainstone": 0.012909,
+      "billing": 0.012999,
+      "difference": -9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799726-078092cf-2821",
+      "rainstone": 0.013191,
+      "billing": 0.013302,
+      "difference": -0.000111
+    },
+    {
+      "resource_key": "anvil-test-1795799730-cbac4864-2824",
+      "rainstone": 0.012482,
+      "billing": 0.012573,
+      "difference": -9.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799739-16ccf418-2828",
+      "rainstone": 0.007846,
+      "billing": 0.007872,
+      "difference": -2.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799746-9f7bd0e6-2831",
+      "rainstone": 0.006648,
+      "billing": 0.006661,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799757-2c6619e8-2835",
+      "rainstone": 0.012387,
+      "billing": 0.012426,
+      "difference": -3.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799786-6d710896-2847",
+      "rainstone": 0.007748,
+      "billing": 0.007766,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799803-443a911f-2854",
+      "rainstone": 0.004483,
+      "billing": 0.004496,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799870-f5fdc1ff-2880",
+      "rainstone": 0.00847,
+      "billing": 0.008512,
+      "difference": -4.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799910-6b2ced6d-2895",
+      "rainstone": 0.006509,
+      "billing": 0.00652,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799921-29e280af-2900",
+      "rainstone": 0.00294,
+      "billing": 0.002953,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799923-a8f1f97f-2901",
+      "rainstone": 0.002091,
+      "billing": 0.002112,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799925-a852bb8f-2902",
+      "rainstone": 0.0021,
+      "billing": 0.0021,
+      "difference": 0.0
+    },
+    {
+      "resource_key": "anvil-test-1795799930-8d7bd980-2823",
+      "rainstone": 0.031155,
+      "billing": 0.031297,
+      "difference": -0.000142
+    },
+    {
+      "resource_key": "anvil-test-1795799932-a853370a-2903",
+      "rainstone": 0.002124,
+      "billing": 0.002128,
+      "difference": -4e-06
+    },
+    {
+      "resource_key": "anvil-test-1795799971-bf966ab5-2919",
+      "rainstone": 0.002861,
+      "billing": 0.002873,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799976-0d39d65f-2921",
+      "rainstone": 0.002823,
+      "billing": 0.002835,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799978-368c37d0-2922",
+      "rainstone": 0.013662,
+      "billing": 0.013761,
+      "difference": -9.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799980-0bf500de-2923",
+      "rainstone": 0.014143,
+      "billing": 0.01421,
+      "difference": -6.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799983-c5faf4ac-2924",
+      "rainstone": 0.014103,
+      "billing": 0.014176,
+      "difference": -7.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795799985-f5eed0c5-2925",
+      "rainstone": 0.013651,
+      "billing": 0.013751,
+      "difference": -0.0001
+    },
+    {
+      "resource_key": "anvil-test-1795800090-7128b6b7-2966",
+      "rainstone": 0.006567,
+      "billing": 0.006582,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800125-b6636bc9-2980",
+      "rainstone": 0.012053,
+      "billing": 0.012135,
+      "difference": -8.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800224-b96f60e8-3018",
+      "rainstone": 0.012892,
+      "billing": 0.012976,
+      "difference": -8.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800226-5ef01308-3019",
+      "rainstone": 0.012491,
+      "billing": 0.012562,
+      "difference": -7.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800229-a117b3ca-3020",
+      "rainstone": 0.011993,
+      "billing": 0.012068,
+      "difference": -7.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800232-49b4a161-3021",
+      "rainstone": 0.012469,
+      "billing": 0.012573,
+      "difference": -0.000104
+    },
+    {
+      "resource_key": "anvil-test-1795800262-e6d161c3-3033",
+      "rainstone": 0.004339,
+      "billing": 0.00435,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800287-4a2a0341-3043",
+      "rainstone": 0.004445,
+      "billing": 0.004467,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800336-e8d59d7b-3062",
+      "rainstone": 0.005218,
+      "billing": 0.005232,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800344-68a6936c-3065",
+      "rainstone": 0.006482,
+      "billing": 0.006497,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800357-8e750402-3070",
+      "rainstone": 0.013443,
+      "billing": 0.013538,
+      "difference": -9.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800364-e681cfb4-3073",
+      "rainstone": 0.012856,
+      "billing": 0.012921,
+      "difference": -6.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800463-7f054a4e-3110",
+      "rainstone": 0.002143,
+      "billing": 0.002146,
+      "difference": -3e-06
+    },
+    {
+      "resource_key": "anvil-test-1795800476-e0e41472-3115",
+      "rainstone": 0.005311,
+      "billing": 0.005351,
+      "difference": -4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800481-dc1b3cb7-3117",
+      "rainstone": 0.006546,
+      "billing": 0.006561,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800580-7e2ee088-3152",
+      "rainstone": 0.028098,
+      "billing": 0.028123,
+      "difference": -2.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800586-5639b17f-3154",
+      "rainstone": 0.00209,
+      "billing": 0.002097,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795800632-b2da9a4d-3172",
+      "rainstone": 0.008124,
+      "billing": 0.00816,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800634-f3c62f54-3173",
+      "rainstone": 0.008107,
+      "billing": 0.008137,
+      "difference": -3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800636-f8047ce0-3174",
+      "rainstone": 0.0084,
+      "billing": 0.00843,
+      "difference": -3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800640-91b77fcc-3175",
+      "rainstone": 0.008019,
+      "billing": 0.008041,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800642-1547520b-3176",
+      "rainstone": 0.017081,
+      "billing": 0.01716,
+      "difference": -7.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800644-9923a0a5-3177",
+      "rainstone": 0.004351,
+      "billing": 0.004367,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800647-2ab7cfbf-3178",
+      "rainstone": 0.016013,
+      "billing": 0.016048,
+      "difference": -3.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800657-8b0c4e45-3182",
+      "rainstone": 0.017192,
+      "billing": 0.017294,
+      "difference": -0.000102
+    },
+    {
+      "resource_key": "anvil-test-1795800660-cdad1a80-3171",
+      "rainstone": 0.007949,
+      "billing": 0.00798,
+      "difference": -3.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800699-7ce60ed3-3196",
+      "rainstone": 0.008068,
+      "billing": 0.008086,
+      "difference": -1.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800705-579a344e-3198",
+      "rainstone": 0.007961,
+      "billing": 0.008021,
+      "difference": -6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800735-05771071-3209",
+      "rainstone": 0.007789,
+      "billing": 0.00781,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800740-81ea9def-3211",
+      "rainstone": 0.00804,
+      "billing": 0.00806,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800746-3b79f053-3213",
+      "rainstone": 0.00787,
+      "billing": 0.007913,
+      "difference": -4.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800749-08cdc317-3214",
+      "rainstone": 0.00788,
+      "billing": 0.007916,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800754-fb80e5ec-3216",
+      "rainstone": 0.008026,
+      "billing": 0.008062,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800768-2571cfd2-3221",
+      "rainstone": 0.0042,
+      "billing": 0.004221,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800771-37a78d7a-3222",
+      "rainstone": 0.004005,
+      "billing": 0.004019,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800774-1f2e3d3b-3223",
+      "rainstone": 0.004011,
+      "billing": 0.004023,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800788-7abeb5a9-3228",
+      "rainstone": 0.013351,
+      "billing": 0.013425,
+      "difference": -7.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800814-19eb82a2-3237",
+      "rainstone": 0.012545,
+      "billing": 0.012662,
+      "difference": -0.000117
+    },
+    {
+      "resource_key": "anvil-test-1795800816-4c4ea077-3238",
+      "rainstone": 0.006438,
+      "billing": 0.006459,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800819-394fea02-3239",
+      "rainstone": 0.006144,
+      "billing": 0.006157,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800822-db6a7653-3240",
+      "rainstone": 0.00632,
+      "billing": 0.006339,
+      "difference": -1.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800850-8d8a9e9e-3250",
+      "rainstone": 0.008082,
+      "billing": 0.008143,
+      "difference": -6.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800853-25dfe866-3251",
+      "rainstone": 0.008231,
+      "billing": 0.008261,
+      "difference": -3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800857-304c3224-3252",
+      "rainstone": 0.008255,
+      "billing": 0.0083,
+      "difference": -4.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800869-2d10ce31-3257",
+      "rainstone": 0.024104,
+      "billing": 0.024247,
+      "difference": -0.000143
+    },
+    {
+      "resource_key": "anvil-test-1795800873-d6d52349-3258",
+      "rainstone": 0.025193,
+      "billing": 0.025328,
+      "difference": -0.000135
+    },
+    {
+      "resource_key": "anvil-test-1795800875-fa9d25e6-3259",
+      "rainstone": 0.005299,
+      "billing": 0.005312,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800877-9bb18e6d-3260",
+      "rainstone": 0.018237,
+      "billing": 0.018385,
+      "difference": -0.000148
+    },
+    {
+      "resource_key": "anvil-test-1795800903-2e913fb7-3269",
+      "rainstone": 0.005292,
+      "billing": 0.005297,
+      "difference": -5e-06
+    },
+    {
+      "resource_key": "anvil-test-1795800921-efa3154d-3275",
+      "rainstone": 0.00594,
+      "billing": 0.005972,
+      "difference": -3.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800927-3f387e02-3277",
+      "rainstone": 0.006098,
+      "billing": 0.006111,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800932-00a87083-3279",
+      "rainstone": 0.006281,
+      "billing": 0.006305,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795800937-1d7f2560-3281",
+      "rainstone": 0.005328,
+      "billing": 0.005336,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801009-aaaed493-3306",
+      "rainstone": 0.005988,
+      "billing": 0.006034,
+      "difference": -4.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801011-8b62fab8-3307",
+      "rainstone": 0.00592,
+      "billing": 0.005966,
+      "difference": -4.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801013-79396fab-3308",
+      "rainstone": 0.006284,
+      "billing": 0.006325,
+      "difference": -4.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801017-46d927e6-3309",
+      "rainstone": 0.006129,
+      "billing": 0.006157,
+      "difference": -2.8e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801019-54b5a7f2-3310",
+      "rainstone": 0.023962,
+      "billing": 0.024062,
+      "difference": -0.0001
+    },
+    {
+      "resource_key": "anvil-test-1795801021-430f6fdc-3311",
+      "rainstone": 0.023735,
+      "billing": 0.023835,
+      "difference": -0.0001
+    },
+    {
+      "resource_key": "anvil-test-1795801029-c3528658-3314",
+      "rainstone": 0.023868,
+      "billing": 0.023942,
+      "difference": -7.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801038-d8f25378-3317",
+      "rainstone": 0.004525,
+      "billing": 0.004546,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801042-b2eaaccf-3318",
+      "rainstone": 0.004304,
+      "billing": 0.004331,
+      "difference": -2.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801044-cdb41a15-3319",
+      "rainstone": 0.005303,
+      "billing": 0.005313,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801067-8e179fb2-3327",
+      "rainstone": 0.004045,
+      "billing": 0.004057,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801081-c6491e95-3332",
+      "rainstone": 0.004024,
+      "billing": 0.004037,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801167-019036e3-3360",
+      "rainstone": 0.00796,
+      "billing": 0.007994,
+      "difference": -3.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801217-9ec27bc8-3376",
+      "rainstone": 0.006467,
+      "billing": 0.006488,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801300-131c1e2f-3403",
+      "rainstone": 0.023145,
+      "billing": 0.023246,
+      "difference": -0.000101
+    },
+    {
+      "resource_key": "anvil-test-1795801303-ebfac0ac-3404",
+      "rainstone": 0.023869,
+      "billing": 0.023987,
+      "difference": -0.000118
+    },
+    {
+      "resource_key": "anvil-test-1795801315-456fdb9c-3408",
+      "rainstone": 0.01698,
+      "billing": 0.01707,
+      "difference": -9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801341-9d83963f-3417",
+      "rainstone": 0.023139,
+      "billing": 0.02323,
+      "difference": -9.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801347-fa874db8-3419",
+      "rainstone": 0.02475,
+      "billing": 0.024841,
+      "difference": -9.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801383-f89f9985-3431",
+      "rainstone": 0.004188,
+      "billing": 0.004204,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801386-94ead3b0-3432",
+      "rainstone": 0.00616,
+      "billing": 0.006184,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801389-34bfe0e9-3433",
+      "rainstone": 0.017511,
+      "billing": 0.017637,
+      "difference": -0.000126
+    },
+    {
+      "resource_key": "anvil-test-1795801392-e1b82bf0-3434",
+      "rainstone": 0.018477,
+      "billing": 0.01858,
+      "difference": -0.000103
+    },
+    {
+      "resource_key": "anvil-test-1795801395-d9cf6d10-3435",
+      "rainstone": 0.017233,
+      "billing": 0.017364,
+      "difference": -0.000131
+    },
+    {
+      "resource_key": "anvil-test-1795801397-2c1c7f74-3436",
+      "rainstone": 0.017018,
+      "billing": 0.017092,
+      "difference": -7.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801443-74456ece-3452",
+      "rainstone": 0.002929,
+      "billing": 0.002937,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801447-199fb683-3453",
+      "rainstone": 0.00294,
+      "billing": 0.002955,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801449-a2b639ec-3454",
+      "rainstone": 0.002937,
+      "billing": 0.002953,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801453-9cc6578d-3455",
+      "rainstone": 0.005671,
+      "billing": 0.005684,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801455-8b75537f-3456",
+      "rainstone": 0.00442,
+      "billing": 0.004431,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801495-b6e9b590-3470",
+      "rainstone": 0.005298,
+      "billing": 0.005311,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801513-156dabc8-3476",
+      "rainstone": 0.005443,
+      "billing": 0.005457,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801571-171bb1f3-3496",
+      "rainstone": 0.016128,
+      "billing": 0.016212,
+      "difference": -8.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801620-b844f7d7-3513",
+      "rainstone": 0.005322,
+      "billing": 0.005351,
+      "difference": -2.9e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801624-f2500ab4-3514",
+      "rainstone": 0.004053,
+      "billing": 0.004065,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801650-ce487511-3523",
+      "rainstone": 0.004078,
+      "billing": 0.004087,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801652-b43ec81f-3524",
+      "rainstone": 0.004015,
+      "billing": 0.004024,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801659-0b287dbb-3526",
+      "rainstone": 0.004055,
+      "billing": 0.004063,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801662-683d4525-3527",
+      "rainstone": 0.025538,
+      "billing": 0.025683,
+      "difference": -0.000145
+    },
+    {
+      "resource_key": "anvil-test-1795801664-57805232-3528",
+      "rainstone": 0.025551,
+      "billing": 0.025739,
+      "difference": -0.000188
+    },
+    {
+      "resource_key": "anvil-test-1795801675-800b3580-3532",
+      "rainstone": 0.025349,
+      "billing": 0.025459,
+      "difference": -0.00011
+    },
+    {
+      "resource_key": "anvil-test-1795801696-86d4ab89-3539",
+      "rainstone": 0.005924,
+      "billing": 0.005944,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801699-2e100d4b-3540",
+      "rainstone": 0.006189,
+      "billing": 0.006213,
+      "difference": -2.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801702-e2ac3bc5-3541",
+      "rainstone": 0.00607,
+      "billing": 0.006093,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801726-3c2350cd-3549",
+      "rainstone": 0.006172,
+      "billing": 0.006185,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801753-dfb37ad1-3559",
+      "rainstone": 0.004092,
+      "billing": 0.004102,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801757-50ec8dd7-3560",
+      "rainstone": 0.00317,
+      "billing": 0.003206,
+      "difference": -3.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801805-fe42a3fb-3576",
+      "rainstone": 0.007767,
+      "billing": 0.007812,
+      "difference": -4.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801808-0ba0def3-3577",
+      "rainstone": 0.008294,
+      "billing": 0.008325,
+      "difference": -3.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801810-ba98127b-3578",
+      "rainstone": 0.017129,
+      "billing": 0.017246,
+      "difference": -0.000117
+    },
+    {
+      "resource_key": "anvil-test-1795801814-b46462a6-3579",
+      "rainstone": 0.018861,
+      "billing": 0.018871,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801816-f9a241c7-3580",
+      "rainstone": 0.017805,
+      "billing": 0.017912,
+      "difference": -0.000107
+    },
+    {
+      "resource_key": "anvil-test-1795801826-ed87260b-3584",
+      "rainstone": 0.00301,
+      "billing": 0.003019,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801830-9661a669-3585",
+      "rainstone": 0.003054,
+      "billing": 0.003076,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801833-ffa5b0b5-3586",
+      "rainstone": 0.002982,
+      "billing": 0.002997,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801836-5aa67f5a-3587",
+      "rainstone": 0.017044,
+      "billing": 0.017155,
+      "difference": -0.000111
+    },
+    {
+      "resource_key": "anvil-test-1795801863-966fd02c-3596",
+      "rainstone": 0.002872,
+      "billing": 0.002879,
+      "difference": -7e-06
+    },
+    {
+      "resource_key": "anvil-test-1795801866-291c1430-3597",
+      "rainstone": 0.002879,
+      "billing": 0.002894,
+      "difference": -1.5e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801869-73d210a1-3598",
+      "rainstone": 0.002861,
+      "billing": 0.002873,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801872-d1347757-3599",
+      "rainstone": 0.002853,
+      "billing": 0.002876,
+      "difference": -2.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801925-920a1f49-3617",
+      "rainstone": 0.002115,
+      "billing": 0.002128,
+      "difference": -1.3e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801928-198193ff-3618",
+      "rainstone": 0.002143,
+      "billing": 0.002157,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801932-7ba3b505-3619",
+      "rainstone": 0.005605,
+      "billing": 0.005642,
+      "difference": -3.7e-05
+    },
+    {
+      "resource_key": "anvil-test-1795801998-307e977e-3641",
+      "rainstone": 0.005276,
+      "billing": 0.005288,
+      "difference": -1.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802033-add3f095-3653",
+      "rainstone": 0.005336,
+      "billing": 0.00535,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802064-f745dd53-3663",
+      "rainstone": 0.005234,
+      "billing": 0.005254,
+      "difference": -2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802155-f670fcb2-3693",
+      "rainstone": 0.004418,
+      "billing": 0.004434,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802187-578698ee-3703",
+      "rainstone": 0.002866,
+      "billing": 0.002876,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802393-7cadf1af-3765",
+      "rainstone": 0.00282,
+      "billing": 0.002831,
+      "difference": -1.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802542-9dd6e7b3-3813",
+      "rainstone": 0.004057,
+      "billing": 0.004066,
+      "difference": -9e-06
+    },
+    {
+      "resource_key": "anvil-test-1795802555-6aaeef08-3817",
+      "rainstone": 0.005292,
+      "billing": 0.005308,
+      "difference": -1.6e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802580-ffbcf60d-3825",
+      "rainstone": 0.005288,
+      "billing": 0.005309,
+      "difference": -2.1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802661-e3cfd9e2-3851",
+      "rainstone": 0.005342,
+      "billing": 0.005356,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802861-d4ddada7-3918",
+      "rainstone": 0.004344,
+      "billing": 0.004366,
+      "difference": -2.2e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802868-ec545812-3920",
+      "rainstone": 0.004417,
+      "billing": 0.004431,
+      "difference": -1.4e-05
+    },
+    {
+      "resource_key": "anvil-test-1795802875-cd5e7401-3921",
+      "rainstone": 0.00443,
+      "billing": 0.004435,
+      "difference": -5e-06
+    },
+    {
+      "resource_key": "anvil-test-1795802880-9564784e-3922",
+      "rainstone": 0.004364,
+      "billing": 0.004374,
+      "difference": -1e-05
+    },
+    {
+      "resource_key": "anvil-test-1795803024-27d195e8-3926",
+      "rainstone": 0.004322,
+      "billing": 0.00433,
+      "difference": -8e-06
+    },
+    {
+      "resource_key": "anvil-test-1795803049-ec99e69c-3928",
+      "rainstone": 0.004171,
+      "billing": 0.004182,
+      "difference": -1.1e-05
+    }
+  ]
+}
